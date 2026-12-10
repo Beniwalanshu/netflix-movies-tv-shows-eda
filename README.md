@@ -1,4 +1,3 @@
-# netflix-movies-tv-shows-eda
 # Netflix Movies & TV Shows Data Analysis
 
 ## Project Overview
